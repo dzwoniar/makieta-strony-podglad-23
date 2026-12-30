@@ -30,15 +30,15 @@ dialog{border:0;border-radius:12px;padding:16px 24px;max-width:640px;width:calc(
 <li><b>Granatowa mgła na zdjęciu:</b> zasłaniała ludzi.</li></ul><button>Zamknij</button></dialog>
 <script>
 const M=[
-['Góra','gora','gora','„Twoja historia zaczyna się tutaj” pasuje do każdego biura. Ludzi zasłania granatowa mgła.','Nagłówek mówi, w czym biuro Cię wyręczy. Zdjęcie jest czyste, z ostrą krawędzią.','Od razu widać twarze i to, w czym biuro pomaga. Numer jest pod nagłówkiem.'],
-['Spacer 3D','wirtualne-spacery','#wirtualne-spacery','Jest dopiero na 15. ekranie. Na telefonie dotknięcie wyrzuca ze strony biura.','Duży, zaraz pod górą. Otwiera się na tej samej stronie, z przyciskiem „Zadzwoń”.','Z 15. ekranu na 2. Przycisk „Zadzwoń” jest cały czas pod ręką.'],
+['Góra','gora','gora','„Twoja historia zaczyna się tutaj” pasuje do każdego biura. Ludzi zasłania granatowa mgła.','Nagłówek mówi, w czym biuro Cię wyręczy. Zdjęcie jest czyste, a kolory te same: granat i żółty.','Od razu widać twarze i to, w czym biuro pomaga. Numer jest pod nagłówkiem.'],
+['Spacer 3D','wirtualne-spacery','#wirtualne-spacery','Jest dopiero na 14. ekranie. Na telefonie dotknięcie wyrzuca ze strony biura.','Duży, zaraz pod górą. Otwiera się na tej samej stronie, z przyciskiem „Zadzwoń”.','Z 14. ekranu na 2. Przycisk „Zadzwoń” jest cały czas pod ręką.'],
 ['Opinie','testimonials','#testimonials','Są na 20. ekranie. Połowę, 3 z 6, napisali kupujący.','Cztery opinie osób, które sprzedały z biurem mieszkanie, i ocena 5,0 z 98 opinii w Google.','Z 20. ekranu na 3. Sprzedający czyta o kimś takim jak on.'],
-['Sprzedane','portfolio','#portfolio','Są na 15. ekranie, a przed nimi trzeci raz te same liczby.','Dom i dwa mieszkania, zaraz po opiniach.','Z 15. ekranu na 4.'],
+['Sprzedane','portfolio','#portfolio','Są na 15. ekranie, a przed nimi trzeci raz te same liczby.','Dom i dwa mieszkania, zaraz po opiniach.','Z 15. ekranu na 3.'],
 ['Jak działamy','process','#process','Pięć kroków zajmuje 4,4 ekranu. Drugi krok jest o kredycie.','Cztery krótkie kroki, tylko o sprzedaży.','Z 4,4 ekranu zostaje 1,2.'],
 ['O nas','zespol','#zespol','Biuro mówi o sobie przed opiniami. Numery agentów są schowane, a przy pani Hannie jest numer pana Jarosława.','Najpierw opinie i sprzedane nieruchomości, potem adres i czworo agentów.','Pod każdym zdjęciem od razu widać numer. Numer pani Hanny potwierdzi biuro.'],
 ['Pytania','faq','#faq','Cztery z sześciu pytań dotyczą kredytu i ubezpieczenia.','Cztery pytania sprzedającego: koszt, papiery, sprzedaż razem z kupnem, okolica.','Sprzedający znajdzie tu swoje pytania. Odpowiedzi potwierdzi biuro.'],
 ['Kontakt','contact','.contact','Trzy pola: imię, telefon i e-mail. Formularz jest tylko na samym dole.','Dwa pola: imię i telefon. Przycisk na górze otwiera formularz od razu.','Mniej pisania i mniej przewijania: cała strona ma 9 ekranów zamiast 25.']];
-const W=[['Dziś','dzis/index.html',['#173961','#ffcc02','#fff']],['Nowa (makieta)','index.html',['#07492e','#5e2f14','#fff']]];
+const W=[['Dziś','dzis/index.html',['#173961','#ffcc02','#fff']],['Nowa (makieta)','index.html',['#173961','#ffcc02','#fff']]];
 const $=x=>document.getElementById(x),pole=$('pole');let m=0,w=1,komp=false;
 W.forEach(([n,u,k],i)=>{const d=document.createElement('section');d.className='kol';d.innerHTML=`<h2><span class="pr">${k.map(c=>`<i style="background:${c}"></i>`).join('')}</span>${n}${i?`<a href="${u}" target="_blank" aria-label="Otwórz w nowej karcie: ${n}" title="Otwórz całą stronę w nowej karcie">↗</a>`:''}</h2><div class="ram"><iframe src="${u}" title="${n}"></iframe></div>`;pole.append(d);d.querySelector('iframe').onload=skok;
 {const b=document.createElement('button');b.textContent=n;b.onclick=()=>{w=i;rys()};$('wersje').append(b)}});
